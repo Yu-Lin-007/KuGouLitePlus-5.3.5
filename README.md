@@ -52,3 +52,15 @@ SHA256：`9d7dabb60737896c5d399abc5654371d14b60b304c9462cd6d329f3c754d42e4`
 ## 说明
 
 本仓库仅做版本适配与搬运，模块功能与原作者 bldf1 的原版一致。如原作者有异议，请联系删除。
+
+## 上游与致谢
+
+本仓库为适配 fork，模块本体来自上游开源项目：
+
+- 原仓库：[bldf1/KuGouLitePlus](https://github.com/bldf1/KuGouLitePlus)（开源 LSPosed 模块，功能更新、反馈与源码请到原仓库）
+- 自动领取接口参考 KuGouMusicApi
+- 歌词解密/解析移植自 Lyricon krckit
+- 液态玻璃着色器移植自 QmDeve/AndroidLiquidGlassView（MIT）
+- 基于 libxposed API 构建
+
+上述上游项目均为 Apache-2.0 协议（液态玻璃着色器为 MIT），感谢原作者与各上游项目的开源工作。
